@@ -46,7 +46,7 @@ public class AppDbContext : DbContext
     }
     private string GetConnectionString()
     {
-        return "Host=localhost;Port=5432;Database=ccp;Username=postgres;Password=postgres";
+        return "Host=[Host];Port=[Port];Database=[Database];Username=[Username];Password=[Password]";
     }
 }
 

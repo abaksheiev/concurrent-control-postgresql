@@ -13,7 +13,7 @@ public class Program
     {
 
         // Ensure DB exists
-        // db.Database.EnsureCreated();
+        db.Database.EnsureCreated();
 
         // Add at least one product
         Logging("Check if there at eleast one record");

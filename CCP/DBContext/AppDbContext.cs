@@ -35,7 +35,7 @@ public class AppDbContext : DbContext
 
             entity.Property(p => p.Id).HasColumnName("id");
             entity.Property(p => p.Name).HasColumnName("name");
-            entity.Property(p => p.Stock).HasColumnName("stock");
+            entity.Property(p => p.Stock).HasColumnName("stock").HasDefaultValue(3);
 
             entity.Property<uint>("xmin")
                   .HasColumnName("xmin")
